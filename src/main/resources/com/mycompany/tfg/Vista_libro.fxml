@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.layout.AnchorPane?>
+
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="935.0" prefWidth="800.0" style="-fx-background-color: #000000;" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.mycompany.tfg.ControllerVistaLibro">
+   <children>
+      <TextArea fx:id="areaLibro" editable="false" layoutX="14.0" layoutY="14.0" prefHeight="874.0" prefWidth="773.0" wrapText="true" />
+      <Button fx:id="btnLibro" layoutX="361.0" layoutY="896.0" mnemonicParsing="false" onAction="#setLibro" text="Cargar libro" />
+   </children>
+</AnchorPane>

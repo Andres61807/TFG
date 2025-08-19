@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.CheckBox?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="412.0" prefWidth="404.0" style="-fx-background-color: #D3A2E1;" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1">
+   <children>
+      <TextField fx:id="titulo" layoutX="26.0" layoutY="71.0" promptText="Titulo " />
+      <ComboBox layoutX="25.0" layoutY="316.0" prefWidth="150.0" promptText="Saga" />
+      <ComboBox layoutX="26.0" layoutY="123.0" prefWidth="150.0" promptText="Genero 1" />
+      <ComboBox layoutX="26.0" layoutY="154.0" prefWidth="150.0" promptText="Genero 2" />
+      <ComboBox layoutX="25.0" layoutY="204.0" prefWidth="150.0" promptText="Autor 1" />
+      <ComboBox layoutX="25.0" layoutY="236.0" prefHeight="25.0" prefWidth="150.0" promptText="Autor 2" />
+      <ComboBox layoutX="25.0" layoutY="267.0" prefHeight="25.0" prefWidth="150.0" promptText="Autor 3" />
+      <DatePicker layoutX="200.0" layoutY="71.0" promptText="Fecha de publicación" />
+      <TextField layoutX="200.0" layoutY="123.0" prefHeight="25.0" prefWidth="174.0" promptText="Precio del libro" />
+      <TextField layoutX="200.0" layoutY="154.0" prefHeight="25.0" prefWidth="174.0" promptText=" Descuento a aplicar" />
+      <CheckBox layoutX="206.0" layoutY="208.0" mnemonicParsing="false" prefHeight="17.0" prefWidth="174.0" text="¿Tiene DRM?" />
+      <Button layoutX="249.0" layoutY="316.0" mnemonicParsing="false" prefHeight="25.0" prefWidth="88.0" text="Modificar" />
+   </children>
+</AnchorPane>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.layout.Pane?>
+
+<Pane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="250.0" prefWidth="450.0" style="-fx-background-color: #25073b;" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.mycompany.tfg.ControllerEliminarLibro">
+   <children>
+      <Button layoutX="35.0" layoutY="181.0" mnemonicParsing="false" onAction="#deleteBook" prefHeight="25.0" prefWidth="61.0" text="Eliminar" />
+      <Button layoutX="355.0" layoutY="181.0" mnemonicParsing="false" onAction="#close" text="Cancelar" />
+      <ComboBox fx:id="comboxBook" layoutX="34.0" layoutY="113.0" prefHeight="25.0" prefWidth="383.0" />
+      <ComboBox fx:id="comboxLibrary" layoutX="35.0" layoutY="63.0" onAction="#setLibrary" prefHeight="25.0" prefWidth="383.0" />
+   </children>
+</Pane>

@@ -1,0 +1,126 @@
+package com.mycompany.tfg.entities;
+
+import java.io.Serializable;
+
+
+public class Usuario implements Serializable {
+
+    private Long id;
+    private String nombre;
+    private String apellidos;
+    private String usuario;
+    private String correo;
+    private String pass;
+    private String semilla;
+    private String fecha_registro;
+    private String ultimo_registro;
+    private Editorial editorial;
+    private Biblioteca biblioteca;
+
+    public Usuario() {
+    }
+
+    public Usuario(Long id, String nombre, String apellidos, String usuario, String correo, String pass, String semilla,
+            String fecha_registro, String ultimo_registro, Editorial editorial, Biblioteca biblioteca) {
+        this.id = id;
+        this.nombre = nombre;
+        this.apellidos = apellidos;
+        this.usuario = usuario;
+        this.correo = correo;
+        this.pass = pass;
+        this.semilla = semilla;
+        this.fecha_registro = fecha_registro;
+        this.ultimo_registro = ultimo_registro;
+        this.editorial = editorial;
+        this.biblioteca = biblioteca;
+    }
+
+    public Long getId() {
+        return id;
+    }
+
+    public void setId(Long id) {
+        this.id = id;
+    }
+
+    public String getNombre() {
+        return nombre;
+    }
+
+    public void setNombre(String nombre) {
+        this.nombre = nombre;
+    }
+
+    public String getApellidos() {
+        return apellidos;
+    }
+
+    public void setApellidos(String apellidos) {
+        this.apellidos = apellidos;
+    }
+
+    public String getUsuario() {
+        return usuario;
+    }
+
+    public void setUsuario(String usuario) {
+        this.usuario = usuario;
+    }
+
+    public String getCorreo() {
+        return correo;
+    }
+
+    public void setCorreo(String correo) {
+        this.correo = correo;
+    }
+
+    public String getPass() {
+        return pass;
+    }
+
+    public void setPass(String pass) {
+        this.pass = pass;
+    }
+
+    public String getSemilla() {
+        return semilla;
+    }
+
+    public void setSemilla(String semilla) {
+        this.semilla = semilla;
+    }
+
+    public String getFecha_registro() {
+        return fecha_registro;
+    }
+
+    public void setFecha_registro(String fecha_registro) {
+        this.fecha_registro = fecha_registro;
+    }
+
+    public String getUltimo_registro() {
+        return ultimo_registro;
+    }
+
+    public void setUltimo_registro(String ultimo_registro) {
+        this.ultimo_registro = ultimo_registro;
+    }
+
+    public Editorial getEditorial() {
+        return editorial;
+    }
+
+    public void setEditorial(Editorial editorial) {
+        this.editorial = editorial;
+    }
+
+    public Biblioteca getBiblioteca() {
+        return biblioteca;
+    }
+
+    public void setBiblioteca(Biblioteca biblioteca) {
+        this.biblioteca = biblioteca;
+    }
+
+}

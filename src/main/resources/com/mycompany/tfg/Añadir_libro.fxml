@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.Pane?>
+
+<Pane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="250.0" prefWidth="450.0" style="-fx-background-color: #25073b;" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.mycompany.tfg.ControllerAñadirLibro">
+   <children>
+      <Button layoutX="35.0" layoutY="181.0" mnemonicParsing="false" onAction="#addBook" prefHeight="25.0" prefWidth="61.0" text="Añadir" />
+      <Button layoutX="355.0" layoutY="181.0" mnemonicParsing="false" onAction="#close" text="Cancelar" />
+      <ComboBox fx:id="comboxLibrary" layoutX="35.0" layoutY="63.0" prefHeight="25.0" prefWidth="391.0" />
+      <TextField fx:id="textfPathBook" layoutX="35.0" layoutY="113.0" prefHeight="25.0" prefWidth="362.0" />
+      <Button layoutX="395.0" layoutY="113.0" mnemonicParsing="false" onAction="#getBook" prefHeight="25.0" prefWidth="25.0">
+         <graphic>
+            <ImageView fitHeight="15.0" fitWidth="20.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@Imagenes/abrir-documento.png" />
+               </image>
+            </ImageView>
+         </graphic></Button>
+   </children>
+</Pane>
